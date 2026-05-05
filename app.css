@@ -1,0 +1,390 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Playfair Display", serif;
+}
+body, .ff2{
+    width: 100%;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+}
+.videoo{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;    
+}
+.videooo{
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height:300px;
+    object-fit: cover; 
+}
+.videoooo{
+    position: absolute;
+    left: 0;
+    width: 95%;
+    margin-left:40px;
+    height:1600px;
+    border-radius: 8px;
+    object-fit: cover; 
+}
+.videooooo{
+    position: absolute;
+    left: 0;
+    width: 95%;
+    margin-left:40px;
+    height:1000px;
+    border-radius: 8px;
+    object-fit: cover; 
+}
+.saca{
+    position: relative;
+    z-index: 2;
+    margin-left: 30px;
+}
+
+.logo{
+    width: 115px ;
+    height: 130px;
+    position: relative;
+    z-index: 2;
+}
+.cuadro{            
+    background-color: rgb(25, 24, 23);
+    width:500px;
+    height:180px;
+}
+.margen{
+    margin-left: 35px;
+    padding: 10px 10px 10px 10px;
+    font-size: 18px;
+    position: relative;
+    z-index: 2;
+}   
+.margen:hover{
+    background-color: white;
+}
+.colo{
+    color: rgb(219, 210, 210);
+    position: relative;
+    z-index: 2;
+}
+
+.colo:hover{
+    color: black;
+    position: relative;
+    z-index: 2;
+}
+
+.btn{
+    background-color: rgb(25, 24, 23);
+    border-color: black;
+    color: white;
+    margin-right: 25px;
+    position: relative;
+    z-index: 2;
+}
+.btn:hover{
+    background-color: rgb(217, 217, 217);
+    color: black;
+}
+.carta{
+    margin-left: 115px;
+    margin-top: 20px;
+}
+.youtube{
+    margin-left: 450px;
+    margin-top: 30px;
+}
+
+.displ{
+    display: flex;
+}
+.tam{
+    height: 280px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+.tam:hover {
+    border: 5px solid black;
+    border-radius: 10px;
+    transform: scale(1.05);
+}
+.tama{
+    height: 350px;
+    width: 250;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+
+}
+.tama:hover {
+    border: 5px solid black;
+    border-radius: 10px;
+    transform: scale(1.05);
+}
+.tamañ{
+    height: 450px;
+    width: 250;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+
+}
+.tamañ:hover{
+    border: 5px solid black;
+    border-radius: 10px;
+    transform: scale(1.05);
+}
+.cuadr{
+    background-color: rgb(39, 38, 38);
+    border-radius: 25px;
+    width:425px;
+    margin-left:460px;
+    text-align: center;
+    justify-content: center;
+}
+.cuadrr{
+    background-color: rgb(39, 38, 38);
+    border-radius: 25px;
+    width:425px;
+    margin-left:450px;
+    text-align: center;
+    justify-content: center;
+}
+.margenT{
+    padding: 30px 10px 10px 10px;
+    margin-left: 10px;
+    position: relative;
+    font-size: 18px;
+    z-index: 2;
+    color: white;
+}
+
+.justificar{
+    text-align: justify;
+}
+
+.deco{
+    text-decoration: none;
+    color: rgb(219, 210, 210);
+    padding: 10px 10px 10px 10px;
+}
+.deco:hover{
+    color: black;
+    background-color: white;
+
+}
+.piemar{
+    margin-top: 50px;
+    margin-left: 60px;
+}
+.marpie{
+    margin-left:60px;
+    text-align: center;
+    margin-top: 20px;
+}
+.marpie1{
+    text-align: center;
+    margin-top: 20px;
+    margin-left:55px;
+}
+.Nle{
+    margin-top: 350px;
+}
+.formcen{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.formstile{
+    background-color: rgb(196, 196, 196);
+    padding: 50px 55px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    border-radius: 20px;
+    text-align: center;
+    width: 650px;
+}
+.inpt{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+.cto{
+    color: rgb(49, 49, 49);
+    font-size: 35px;
+}
+.lbl{
+    color: #283629;
+    font-weight: 600;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+.iptt{
+    padding: 17px 25px;
+    border-radius: 25px;
+    margin-bottom: 20px;
+    background-color: white;
+    border: 2px solid rgb(52, 51, 50) ;
+    outline: none;
+}
+.PC{
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+.lik{
+    color: rgb(59, 58, 56) ;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+.Btn{
+    font-size: 16px;
+    color: #fff;
+    border: 0;
+    border-radius: 25px;
+    background-color: rgb(89, 89, 89);
+    box-shadow: 0 0 20px rgb(0, 0, 0);
+    cursor: pointer;
+}
+.Btn:hover{
+    background-color: rgb(196, 191, 191);
+    color: black;
+}
+.VidPosi{
+  margin-left:110px;
+  margin-top: 40px;
+  width: 262x;
+  height: 450px;
+  border-radius: 15px;
+  border: solid 10px  rgb(25, 24, 23);
+}
+.jonz{
+    margin-left: 130px;
+    border-radius: 15px;
+}
+.desp{
+    margin-left: 30px;
+}
+.VidPosii{
+  margin-left:135px;
+  margin-top: 40px;
+  width: 262x;
+  height: 450px;
+  border-radius: 15px;
+  border: solid 10px  rgb(25, 24, 23);
+}.VidPosiii{
+  margin-left:260px;
+  margin-top: 40px;
+  width: 262x;
+  height: 450px;
+  border-radius: 15px;
+  border: solid 10px  rgb(25, 24, 23);
+}
+.wsp{
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    transition: .3s ease;
+}
+.wsp:hover{
+    transform:translateY(-8px);
+}
+.ff2{
+    position: fixed;
+    top: 0;
+    left:0%;
+    background-color: rgba(0, 0, 0, 0.5);
+    transition: all 500ms ease;
+    opacity: 0;
+    visibility: hidden;
+    display: flex;
+}
+#f1:checked ~ .ff2{
+    opacity: 1;
+    visibility: visible;
+
+}
+.ff3{
+    width: 500px;
+    height: 400px;
+    margin: auto;
+    background-color: #ffff;
+    box-shadow: 1px 7px 25px rgba(0, 0, 0, 0.6);
+    transition: all 500ms ease;
+    position: relative;
+    transform: translateY(-30%);
+
+}
+#f1:checked ~ .ff2 .ff3{
+    transform: translateY(0%);
+}  
+.ff3 header{
+    padding: 10px;
+    background: #525151;
+    color: #fff;
+}
+.ff3 label{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+}
+#f1{
+    display: none;
+}
+.ff1{
+    background:black;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.ff1:hover{
+    background-color: white;
+    color: black;
+    border: 2px solid black;
+    
+    
+}
+.yap{
+    margin-left: 70px;
+}
+.txts{
+    font-size: 18px;
+    padding: 20px 20px 20px 20px;
+    border-radius: 8px;
+    background-color: rgb(32, 32, 32);
+    color: white;
+}
+.viddrip{
+    position: absolute;
+    left: 0;
+    width: 95%;
+    height: 550px;
+    margin-left:40px;
+    border-radius: 8px;
+    object-fit: cover; 
+}
+.tmñ{
+    width: 500px;
+    height: 400px;
+    text-align:justify;
+    margin-left: 140px;
+}
+.sms {
+    margin-left: 100px;
+    border-radius: 10px;
+    border: solid 5px rgb(25, 24, 23);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.sms:hover {
+    border-color: rgb(217, 217, 217);
+    transform: scale(1.05);
+}
